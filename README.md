@@ -14,11 +14,11 @@ https://github.com/user-attachments/assets/d521ee61-63b1-40c4-b36f-850e4ded7e40
 
 ## 下载安装
 
-当前版本：**v1.3.3**
+当前版本：**v1.3.4**
 
 - GitHub 安装包：[XMUCourse.Apk](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest/download/XMUCourse.Apk)
 - GitHub 发布页：[Releases](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest)
-- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/i2Xa14i5utgd)（提取码 `xmuc`）
+- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/ibo3z4iptlxg)（提取码 `xmuc`）
 
 GitHub 打不开时，用蓝奏云即可。
 
@@ -70,6 +70,15 @@ GitHub 打不开时，用蓝奏云即可。
 有问题可以加 QQ 群 **1079554686**，或在 App 里提交意见反馈。
 
 ## 更新记录
+
+### v1.3.4
+
+- 修复登录一段时间后课表、成绩等取不到新数据却没有提示的问题：会话过期会先自动续期，再用记住的密码重登；确实失效时回到登录页并说明原因
+- 网页登录（统一身份认证）前会提示：不保存账号密码、凭证随平台过期，建议账号密码登录
+- 校园工具新增「思明校区校园摆渡车乘车指南」：海韵高峰专线与思明环线的站点、运营时间、票价、白名单认证与扫码乘车
+- 设置新增「液态玻璃」：顶栏、底栏、卡片与图标换成玻璃质感，底栏改为悬浮药丸，内容从栏下滑过（安卓为轻量档）
+- 集市：从二手页右拖可回到课程表，从拼车页左拖可进入更多
+- 日程页不再重复显示「今日课程已全部完成」
 
 ### v1.3.3
 
