@@ -14,11 +14,11 @@ https://github.com/user-attachments/assets/d521ee61-63b1-40c4-b36f-850e4ded7e40
 
 ## 下载安装
 
-当前版本：**v1.3.4**
+当前版本：**v1.3.5**
 
 - GitHub 安装包：[XMUCourse.Apk](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest/download/XMUCourse.Apk)
 - GitHub 发布页：[Releases](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest)
-- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/igcVs4iq8r8h)（提取码 `xmuc`）
+- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/iN41R4j39l7e)（提取码 `xmuc`）
 
 GitHub 打不开时，用蓝奏云即可。
 
@@ -70,6 +70,12 @@ GitHub 打不开时，用蓝奏云即可。
 有问题可以加 QQ 群 **1079554686**，或在 App 里提交意见反馈。
 
 ## 更新记录
+
+### v1.3.5
+
+- 修复开启「液态玻璃」后，帖子、统一身份认证等页面顶部多出一条空白的问题（已安装 1.3.4 重发包的用户此前已修复）
+- 新版本提示与 iOS 分开：iOS 改为直接从 App Store 获取更新，Android 仍在 App 内提示并提供下载
+- 上报 App 版本信息，便于定位问题与统计各版本使用情况
 
 ### v1.3.4
 
