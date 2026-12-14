@@ -1,6 +1,6 @@
 # XMU 课程表
 
-给厦大同学用的 Android 课表 App。用学校统一身份认证（CAS）登录后，就能看自己的课表，也能查成绩、考试、培养方案，用常用工具和校园集市。
+给厦大同学用的 Android / iOS 课表 App。用学校统一身份认证（CAS）登录后，就能看自己的课表，也能查成绩、考试、培养方案，用常用工具和校园集市。
 
 **课表是核心，日常够用**：登录、日课表 / 周课表、切学期切周、本地缓存、断线自动重登，都可以直接拿来用。
 
@@ -14,6 +14,12 @@ https://github.com/user-attachments/assets/d521ee61-63b1-40c4-b36f-850e4ded7e40
 
 ## 下载安装
 
+**iOS（苹果版）**
+
+- App Store：[前往下载「XMU 课程表」](https://apps.apple.com/cn/app/id6841966994)（也可在 App Store 直接搜索「XMU 课程表」）
+
+**Android（安卓版）**
+
 当前版本：**v1.3.6**
 
 - GitHub 安装包：[XMUCourse.Apk](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest/download/XMUCourse.Apk)
@@ -22,7 +28,7 @@ https://github.com/user-attachments/assets/d521ee61-63b1-40c4-b36f-850e4ded7e40
 
 GitHub 打不开时，用蓝奏云即可。
 
-安装步骤：
+Android 安装步骤：
 
 1. 把 APK 传到 Android 手机
 2. 允许「安装未知来源应用」
