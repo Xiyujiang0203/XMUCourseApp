@@ -20,7 +20,7 @@ https://github.com/user-attachments/assets/d521ee61-63b1-40c4-b36f-850e4ded7e40
 
 **Android（安卓版）**
 
-当前版本：**v1.3.6**
+当前版本：**v1.3.7**
 
 - GitHub 安装包：[XMUCourse.Apk](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest/download/XMUCourse.Apk)
 - GitHub 发布页：[Releases](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest)
@@ -78,6 +78,13 @@ Android 安装步骤：
 有问题可以加 QQ 群 **1079554686**，或在 App 里提交意见反馈。
 
 ## 更新记录
+
+### v1.3.7
+
+- Android 安装包瘦身：仅打包主流 64 位（`arm64-v8a`）架构，安装包体积从约 21 MB 降至约 12 MB，支持直接覆盖安装
+- 新增匿名使用频次与关键错误码上报（仅使用本地随机匿名标识、不关联学号，且仅在同意隐私政策后上报），便于更早发现登录/教务故障与优化常用功能
+- iOS：免费试用期由 7 天延长至 21 天；新增邀请好友得免费时长（iOS 16 及以上，双方各得 7 天）
+- 同步更新《用户协议与隐私政策》对应条款
 
 ### v1.3.6
 
