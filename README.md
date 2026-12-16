@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/d521ee61-63b1-40c4-b36f-850e4ded7e40
 
 - GitHub 安装包：[XMUCourse.Apk](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest/download/XMUCourse.Apk)
 - GitHub 发布页：[Releases](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest)
-- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/iqagK4jbp3oh)（提取码 `xmuc`）
+- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/i4pOZ4jv5itc)（提取码 `xmuc`）
 
 GitHub 打不开时，用蓝奏云即可。
 
@@ -54,7 +54,7 @@ Android 安装步骤：
 - 成绩、考试、培养方案（本研分流）
 - 研究生选课（方案内 / 计划内 / 非计划 / 已选 / 已开查询，预选课表预览）
 - 本科生选课（多 Tab 课程查询、已选课程、条件搜索、选课检查；选课/退课待上线）
-- 常用工具：校历、虚拟/静态地图、图书馆书目检索（支持校外访问）、图书馆开放时间、图书馆座位系统管理规则、翔安班车时刻表、翔安校园公交安排、健康证提示、常用电话
+- 常用工具：校历、虚拟/静态地图、图书馆书目检索（支持校外访问）、图书馆开放时间、图书馆座位系统管理规则、翔安班车时刻表、思明校区校园摆渡车乘车指南、翔安校园公交安排、健康证提示、常用电话
 - 意见反馈（新建可附最多 3 张图，能看到管理端回复）
 - 检查更新、分享应用、QQ 交流群、捐赠入口
 - 设置可隐藏底部「集市」入口
@@ -82,9 +82,8 @@ Android 安装步骤：
 ### v1.3.7
 
 - Android 安装包瘦身：仅打包主流 64 位（`arm64-v8a`）架构，安装包体积从约 21 MB 降至约 12 MB，支持直接覆盖安装
-- 新增匿名使用频次与关键错误码上报（仅使用本地随机匿名标识、不关联学号，且仅在同意隐私政策后上报），便于更早发现登录/教务故障与优化常用功能
 - iOS：免费试用期由 7 天延长至 21 天；新增邀请好友得免费时长（iOS 16 及以上，双方各得 7 天）
-- 同步更新《用户协议与隐私政策》对应条款
+- 优化应用稳定性与部分细节体验
 
 ### v1.3.6
 
