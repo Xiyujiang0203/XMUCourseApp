@@ -20,15 +20,24 @@ jobs:
           import json
           import pathlib
           import re
+          import urllib.parse
           import urllib.request
 
           api = "http://8.134.110.22/api/v1/app/release"
           with urllib.request.urlopen(api, timeout=15) as resp:
               data = json.loads(resp.read().decode())
-          url = (data.get("download_url") or "").strip()
+          # 后台把 App 内下载地址（download_url，可能是自家服务器直链）和蓝奏云地址（lanzou_url）分开了；
+          # README 这一行只写蓝奏云。旧后端没有 lanzou_url 时，download_url 是蓝奏云才用它。
+          url = (data.get("lanzou_url") or "").strip()
+          if not url:
+              fallback = (data.get("download_url") or "").strip()
+              host = urllib.parse.urlparse(fallback).hostname or ""
+              if re.search(r"(^|\.)lanzou[a-z]*\.com$", host):
+                  url = fallback
           pwd = (data.get("download_password") or "xmuc").strip() or "xmuc"
           if not url:
-              raise SystemExit("empty download_url")
+              print("API 没有蓝奏云地址，README 保持不变")
+              raise SystemExit(0)
 
           path = pathlib.Path("README.md")
           text = path.read_text(encoding="utf-8")
