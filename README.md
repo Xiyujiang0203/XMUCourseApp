@@ -20,11 +20,11 @@ https://github.com/user-attachments/assets/d521ee61-63b1-40c4-b36f-850e4ded7e40
 
 **Android（安卓版）**
 
-当前版本：**v1.3.9**
+当前版本：**v1.3.10**
 
 - GitHub 安装包：[XMUCourse.Apk](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest/download/XMUCourse.Apk)
 - GitHub 发布页：[Releases](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest)
-- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/iN0Tc4kvp7kd)（提取码 `xmuc`）
+- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/itLBJ4l09vxe)（提取码 `xmuc`）
 
 GitHub 打不开时，用蓝奏云即可。已装旧版的直接安装新包覆盖即可，无需卸载，数据和登录都会保留。
 
@@ -79,6 +79,10 @@ Android 安装步骤：
 有问题可以加 QQ 群 **1079554686**，或在 App 里提交意见反馈。
 
 ## 更新记录
+
+### v1.3.10
+
+- 更新集市页面 UI
 
 ### v1.3.9
 
