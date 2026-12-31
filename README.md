@@ -20,11 +20,11 @@ https://github.com/user-attachments/assets/d521ee61-63b1-40c4-b36f-850e4ded7e40
 
 **Android（安卓版）**
 
-当前版本：**v1.3.10**
+当前版本：**v1.4.0**
 
 - GitHub 安装包：[XMUCourse.Apk](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest/download/XMUCourse.Apk)
 - GitHub 发布页：[Releases](https://github.com/Xiyujiang0203/XMUCourseApp/releases/latest)
-- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/itLBJ4l09vxe)（提取码 `xmuc`）
+- 蓝奏云：[打开下载页](https://xmucourse.lanzout.com/iyTyA4lcd7gj)（提取码 `xmuc`）
 
 GitHub 打不开时，用蓝奏云即可。已装旧版的直接安装新包覆盖即可，无需卸载，数据和登录都会保留。
 
@@ -79,6 +79,14 @@ Android 安装步骤：
 有问题可以加 QQ 群 **1079554686**，或在 App 里提交意见反馈。
 
 ## 更新记录
+
+### v1.4.0
+
+- 课表静默同步与流畅度优化：
+  - 本地已有课表缓存时启用 12 小时冷却机制，冷却期内打开 App、切换页面或切周不再重复请求教务系统
+  - 后台同步不再弹出全屏加载遮罩，改为在课表左上角「同步时间」处显示轻量小圆环进度条，同步期间可正常看课表、切换周次与视图
+  - 点击左上角「x分钟前同步」可直接原地手动静默刷新，不打断当前浏览
+  - 切周改为 0 延迟即时响应；切换到已缓存的历史学期秒切展示
 
 ### v1.3.10
 
